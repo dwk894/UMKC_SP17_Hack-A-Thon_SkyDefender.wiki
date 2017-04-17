@@ -1,6 +1,6 @@
 # 2017 Spring UMKC & H&R Block Hackathon - Waste Collection Analysis - Web Application (CSEE Use Case)
 
-## Team - The Brokers
+## Team - Sky Defender
 Dayu Wang (#45), Yunlong Liu (#22), Chen Wang (#44), Ting Xia 
 
 ## Link to Page
